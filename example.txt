@@ -1,0 +1,2 @@
+Hello, this is an example file.
+It has multiple lines.
